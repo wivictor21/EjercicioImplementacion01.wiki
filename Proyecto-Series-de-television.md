@@ -67,23 +67,26 @@ Esta clase es creada para identificar las diferentes episodios que tendrá una s
 
 ### Atributos:
 
-1. **_nombre:String_**: 
-1. **_resumen:String_**:
-1. **_duracion:String_**:
+1. **_nombre:String_**: Éste atributo sirve para indicar el nombre que tendrá un episodio.
+1. **_resumen:String_**: Éste atributo sirve para indicar el resumen de un episodio.
+1. **_duracion:String_**: Éste atributo sirve para indicar la duración que tendrá el capitulo.
 
 ## Persona:
+Esta clase es creada para identificar las diferentes personas que trabajaran en la serie, esta clase es abstracta por lo que solo se puede implementar sus hijo que son Actor y Director.
 
 ### Atributos:
 
-1. **_nombre:String_**:
-1. **_descripcion:String_**: 
-1. **_fotografia:String_**:
+1. **_nombre:String_**: Éste atributo sirve para indicar el nombre que tendrá una persona
+1. **_descripcion:String_**: Éste atributo sirve para indicar la descripcion de esa persona
+1. **_fotografia:String_**: Éste atributo sirve para indicar la fotografia que tendrá esa persona.
 
 
 ### Metodos:
 
-1. **_mostrarDetalle()_**: 
+1. **_mostrarDetalle()_**: Éste metodo sirve para mostrar los atributos que tiene la persona.
 
 ## Director:
+Esta clase es creada para identificar los directores que tendrá una serie, es una clase hija de Persona por lo que se heredan todos sus atributos, se hereda un metodo abstracto que es mostrarDetalle() para mostrar los atributos de director.
 
 ## Actor:
+Esta clase es creada para identificar los actores que tendrá una serie, es una clase hija de Persona por lo que se heredan todos sus atributos, se hereda un metodo abstracto que es mostrarDetalle() para mostrar los atributos de actor.
